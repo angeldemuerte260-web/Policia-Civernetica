@@ -1,0 +1,1 @@
+VERIFICADOR DE WHATSAPP - DEMOSTRACIÓN\n\nAbre index.html en un navegador.\nLa verificación es una animación ficticia: no se conecta a WhatsApp, no consulta registros ni confirma actividad sospechosa real.\nNo solicita códigos de verificación ni contraseñas.\n

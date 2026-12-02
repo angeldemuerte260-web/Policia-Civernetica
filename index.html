@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verificación de seguridad - Demostración</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="panel">
+    <div class="marca">VERIFICACIÓN DE SEGURIDAD</div>
+    <div class="simulacion">Por favor virificar su número de celular o teléfono</div>
+
+    <div class="icono" aria-hidden="true">⌕</div>
+    <h1>Revisión de actividad de cuenta</h1>
+    <p class="intro">
+     Se procederá a realizar una revisión del número de teléfono registrado, con el propósito de comprobar posibles vinculaciones con dispositivos informáticos externos y detectar cualquier actividad inusual asociada a la cuenta.
+    </p>
+
+    <label for="numero">Imgrese su número de WhatsApp</label>
+    <input id="numero" type="tel" placeholder="+ código de país y número"
+           autocomplete="off" inputmode="tel">
+
+    <button id="verificar" type="button">Iniciar verificación de demostración</button>
+
+    <div id="progreso" class="progreso oculto" aria-live="polite">
+      <div class="barra"><span id="relleno"></span></div>
+      <p id="estadoProceso">Preparando demostración...</p>
+    </div>
+
+    <section id="resultado" class="resultado oculto" aria-live="polite">
+      <div class="alerta">⚠</div>
+      <div class="rotulo">RESULTADO DE DEMOSTRACIÓN</div>
+      <h2>Indicios de actividad sospechosa</h2>
+      <p>La simulación muestra posibles indicios de actividad desde un
+         dispositivo no reconocido.</p>
+      <div class="detalle"><strong>Estado:</strong> Requiere revisión adicional.</div>
+      <div class="detalle"><strong>Nivel de alerta:</strong> Sospecha pendiente de verificación.</div>
+      <p class="nota">
+        Este resultado es ficticio y se muestra únicamente como ejemplo.
+        No confirma actividad irregular, acceso no autorizado ni investigación policial.
+      </p>
+    </section>
+
+    <footer>
+      Para revisar la seguridad real de WhatsApp, abre WhatsApp en tu dispositivo
+      y consulta <strong>Dispositivos vinculados</strong> desde el menú de la aplicación.
+      No compartas códigos de verificación ni contraseñas.
+    </footer>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
